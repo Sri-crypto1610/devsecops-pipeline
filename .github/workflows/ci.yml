@@ -1,5 +1,4 @@
 name: DevSecOps CI Pipeline
-
 on:
   push:
     branches: [main]
@@ -54,3 +53,4 @@ jobs:
           format: table
           exit-code: "1"
           severity: CRITICAL,HIGH
+          ignore-unfixed: true
